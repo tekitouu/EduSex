@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>Aprende | EduSex Villa Victoria</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="back-page-button" href="inicio.html" onclick="if (history.length > 1) { event.preventDefault(); history.back(); }" aria-label="Regresar a la página anterior">← <span>Regresar</span></a>
+
+<header class="site-header">
+<div class="nav-shell">
+<a class="brand" href="inicio.html" aria-label="EduSex Villa Victoria, inicio"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><span><b>EduSex</b><small>VILLA VICTORIA</small></span></a>
+<button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav class="site-nav" id="siteNav"><a class="nav-link " href="inicio.html">Inicio</a>
+<a class="nav-link active" href="aprende.html">Aprende</a>
+<a class="nav-link " href="mitos.html">Mitos y realidades</a>
+<a class="nav-link " href="ciclo.html">Herramientas</a>
+<a class="nav-link " href="centros.html">Centros de salud</a>
+<a class="nav-link " href="chatbot.html">Orientador virtual</a>
+<a class="nav-link" href="progreso.html">Mi progreso</a></nav>
+<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot">♡</span><span>Mi perfil</span></a></div>
+</div>
+</header>
+<main class="page-shell">
+
+<section class="page-hero tint-pink"><div><p class="eyebrow">APRENDE A TU RITMO</p><h1>Información que te acompaña.</h1><p>Explora temas de salud sexual y reproductiva con lenguaje claro y respetuoso.</p></div><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=650&q=80" alt="Jóvenes estudiando en equipo"></section>
+<div class="section-heading"><div><h2>Temas para explorar</h2><p class="muted">Selecciona una tarjeta para conocer más.</p></div><div class="search-control"><input id="resourceSearch" class="form-control" placeholder="Buscar tema..."><button id="resourceSearchBtn" class="btn btn-primary">Buscar</button></div></div>
+<div class="load-resource-row"><button id="loadFeaturedResources" class="btn btn-mint" type="button">Cargar recursos recomendados</button><span id="loadResourcesFeedback" class="muted" role="status"></span></div>
+<div id="featuredResources" class="grid grid-2"></div>
+<div id="resourceGrid" class="grid grid-3 resource-grid">
+<article class="resource-card" data-search="consentimiento derechos relaciones"><img src="https://www.thelemontreeeducation.com/wp-content/uploads/2023/02/close-up-view-of-young-woman-making-stop-gesture-with-her-hand-963x563.jpg" alt="Estudiantes"><div class="resource-body"><span class="pill">Derechos y relaciones</span><h3>Consentimiento y límites</h3><p>Aprende qué significa aceptar libremente y respetar los límites de cada persona.</p><a class="card-link" href="consentimiento.html">Leer guía →</a></div></article>
+<article class="resource-card" data-search="anticonceptivos preservativo prevención embarazo"><img src="https://ipaslac.org/wp-content/uploads/2020/06/ACTUALIZACION-Blog-comunicado-IpasLAC_Metodos-acticonceptivos-1080x675.png" alt="Material de salud"><div class="resource-body"><span class="pill">Prevención</span><h3>Métodos anticonceptivos</h3><p>Conoce las opciones de prevención del embarazo y sus diferencias.</p><a class="card-link" href="anticonceptivos.html">Conocer métodos →</a></div></article>
+<article class="resource-card" data-search="its infecciones sexual salud pruebas"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN_4colOwAWvOHAsAJ8yQkz_9dQqAMejg37GEb8m-oWXdVP6_B_YIJ3hI&s=10" alt="Atención de salud"><div class="resource-body"><span class="pill">Salud sexual</span><h3>Prevención de ITS</h3><p>Conoce medidas de prevención y cuándo consultar por pruebas.</p><a class="card-link" href="recursos.html#its">Ver recursos →</a></div></article>
+<article class="resource-card" data-search="pubertad cambios cuerpo emociones"><img src="https://cedie.conicet.gov.ar/wp-content/uploads/sites/21/2022/07/La-pubertad-un-reloj-a-veces-inexacto.png" alt="Adolescente sonriendo"><div class="resource-body"><span class="pill">Conoce tu cuerpo</span><h3>Pubertad y cambios</h3><p>Comprende los cambios físicos y emocionales que pueden aparecer.</p><a class="card-link" href="recursos.html#pubertad">Explorar tema →</a></div></article>
+<article class="resource-card" data-search="ciclo menstrual periodo menstruación síntomas"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDuYFLKOh5-CxYU9jss8RL_yTpVnYbN3MHv5ajG_edeFtiXEPKpQgHNSaV&s=10" alt="Cuaderno y flores"><div class="resource-body"><span class="pill">Autocuidado</span><h3>Ciclo menstrual</h3><p>Registra observaciones y aprende sobre las etapas del ciclo.</p><a class="card-link" href="ciclo.html">Abrir herramienta →</a></div></article>
+<article class="resource-card" data-search="consulta médica centros salud preguntas"><img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=700&q=80" alt="Profesional de salud"><div class="resource-body"><span class="pill">Orientación</span><h3>Preparar una consulta</h3><p>Organiza tus preguntas para conversar con personal de salud.</p><a class="card-link" href="consulta.html">Preparar preguntas →</a></div></article>
+</div>
+
+</main>
+<footer class="site-footer"><div class="footer-brand"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><div><b>EduSex Villa Victoria</b><p>Información, cuidado y decisiones con confianza.</p></div></div><div class="footer-links"><a href="recursos.html">Recursos</a><a href="preguntas.html">Preguntas frecuentes</a><a href="accesibilidad.html">Accesibilidad</a></div><p class="footer-note">Contenido educativo. Si algo te preocupa, consulta a personal de salud.</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

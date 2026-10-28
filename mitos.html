@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>Mitos y realidades | EduSex Villa Victoria</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="back-page-button" href="inicio.html" onclick="if (history.length > 1) { event.preventDefault(); history.back(); }" aria-label="Regresar a la página anterior">← <span>Regresar</span></a>
+
+<header class="site-header">
+<div class="nav-shell">
+<a class="brand" href="inicio.html" aria-label="EduSex Villa Victoria, inicio"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><span><b>EduSex</b><small>VILLA VICTORIA</small></span></a>
+<button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav class="site-nav" id="siteNav"><a class="nav-link " href="inicio.html">Inicio</a>
+<a class="nav-link " href="aprende.html">Aprende</a>
+<a class="nav-link active" href="mitos.html">Mitos y realidades</a>
+<a class="nav-link " href="ciclo.html">Herramientas</a>
+<a class="nav-link " href="centros.html">Centros de salud</a>
+<a class="nav-link " href="chatbot.html">Orientador virtual</a>
+<a class="nav-link" href="progreso.html">Mi progreso</a></nav>
+<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot">♡</span><span>Mi perfil</span></a></div>
+</div>
+</header>
+<main class="page-shell">
+
+<section class="page-hero tint-lilac"><div><p class="eyebrow">INFORMACIÓN CONFIABLE</p><h1>Mitos y realidades</h1><p>Cuestiona lo que escuchas y contrasta la información antes de tomar decisiones.</p></div><img src="https://i.pinimg.com/1200x/f3/3b/f2/f33bf2be8aa41f8727a17d3a46f649e5.jpg" alt="Personas aprendiendo"></section>
+<section class="myth-quiz-intro">
+<div class="quiz-sticker"><i class="bi bi-stars"></i></div>
+<div><p class="eyebrow">¡PON A PRUEBA LO QUE SABES!</p><h2>¿Mito o realidad?</h2><p>Lee cada afirmación y elige tu respuesta. Después descubrirás si acertaste y por qué.</p></div>
+<div class="quiz-score" aria-live="polite"><span>Tu puntaje</span><strong id="mythScore">0 / 0</strong></div>
+</section>
+<div class="myth-quiz-tools"><label for="mythFilter">Explorar por tema</label><select id="mythFilter" class="form-select"><option value="todos">Todos los temas</option><option value="embarazo">Embarazo</option><option value="anticoncepcion">Anticoncepción</option><option value="its">ITS</option><option value="consentimiento">Consentimiento</option><option value="cuerpo">Cuerpo y salud</option></select><button type="button" class="btn-soft" id="resetMythQuiz"><i class="bi bi-arrow-counterclockwise"></i> Reiniciar</button></div>
+<div class="myth-list" id="mythQuizList">
+<article class="myth-card myth-quiz-card" data-answer="mito" data-topic="embarazo">
+<div class="myth-number">01</div>
+<div class="myth-question"><span class="myth-topic">Embarazo</span><h3>“En la primera relación sexual no es posible quedar embarazada.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>El embarazo puede ocurrir en cualquier relación sexual con posibilidad de fecundación sin protección, incluso la primera vez.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="mito" data-topic="embarazo">
+<div class="myth-number">02</div>
+<div class="myth-question"><span class="myth-topic">Embarazo</span><h3>“Bañarse o usar duchas vaginales después de tener relaciones evita el embarazo.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>La higiene externa no evita un embarazo. Las duchas vaginales tampoco son un método anticonceptivo.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="realidad" data-topic="consentimiento">
+<div class="myth-number">03</div>
+<div class="myth-question"><span class="myth-topic">Consentimiento</span><h3>“El consentimiento puede retirarse en cualquier momento.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>El consentimiento debe ser libre, informado y específico. Cualquier persona puede cambiar de opinión en cualquier momento.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="mito" data-topic="anticoncepcion">
+<div class="myth-number">04</div>
+<div class="myth-question"><span class="myth-topic">Anticoncepción</span><h3>“Todos los métodos anticonceptivos previenen las ITS.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>Muchos métodos previenen embarazos, pero no infecciones. El preservativo reduce el riesgo de muchas ITS cuando se usa correctamente.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="mito" data-topic="its">
+<div class="myth-number">05</div>
+<div class="myth-question"><span class="myth-topic">ITS</span><h3>“Una persona con una ITS siempre tiene síntomas.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>Algunas ITS no presentan síntomas. Las pruebas y la orientación sanitaria ayudan a saber qué hacer.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="mito" data-topic="anticoncepcion">
+<div class="myth-number">06</div>
+<div class="myth-question"><span class="myth-topic">Anticoncepción</span><h3>“Usar dos preservativos al mismo tiempo protege más.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>Usar dos puede aumentar la fricción y favorecer que se rompan. Se recomienda usar uno correctamente.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="realidad" data-topic="embarazo">
+<div class="myth-number">07</div>
+<div class="myth-question"><span class="myth-topic">Embarazo</span><h3>“Se puede quedar embarazada durante la menstruación.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>Aunque la probabilidad puede variar durante el ciclo, no es imposible. Los ciclos pueden variar y los espermatozoides pueden sobrevivir varios días.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="mito" data-topic="anticoncepcion">
+<div class="myth-number">08</div>
+<div class="myth-question"><span class="myth-topic">Anticoncepción</span><h3>“La anticoncepción de emergencia interrumpe un embarazo establecido.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>La anticoncepción de emergencia ayuda a prevenir el embarazo después de una relación sin protección; no interrumpe un embarazo establecido.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="realidad" data-topic="consentimiento">
+<div class="myth-number">09</div>
+<div class="myth-question"><span class="myth-topic">Consentimiento</span><h3>“Hablar sobre consentimiento y anticoncepción ayuda a tomar decisiones informadas.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>La comunicación respetuosa y la información confiable ayudan a reconocer límites, opciones y necesidades de cuidado.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="mito" data-topic="its">
+<div class="myth-number">10</div>
+<div class="myth-question"><span class="myth-topic">ITS</span><h3>“El VIH se transmite por abrazar o compartir cubiertos.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>El VIH no se transmite por abrazos, contacto casual ni por compartir platos o cubiertos.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="mito" data-topic="cuerpo">
+<div class="myth-number">11</div>
+<div class="myth-question"><span class="myth-topic">Cuerpo y salud</span><h3>“Todas las personas tienen el mismo ciclo menstrual de 28 días.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>La duración del ciclo puede variar entre personas y también de un mes a otro.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="realidad" data-topic="anticoncepcion">
+<div class="myth-number">12</div>
+<div class="myth-question"><span class="myth-topic">Anticoncepción</span><h3>“El preservativo debe revisarse y usarse siguiendo las instrucciones del empaque.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>Revisa la fecha de caducidad y el empaque, y usa un preservativo nuevo de principio a fin en cada relación.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="mito" data-topic="consentimiento">
+<div class="myth-number">13</div>
+<div class="myth-question"><span class="myth-topic">Consentimiento</span><h3>“Si alguien dice “sí” una vez, ya no puede cambiar de opinión.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>El consentimiento es reversible. Un “sí” anterior no obliga a continuar y puede retirarse en cualquier momento.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="realidad" data-topic="its">
+<div class="myth-number">14</div>
+<div class="myth-question"><span class="myth-topic">ITS</span><h3>“La vacuna contra el VPH puede ayudar a prevenir varios tipos de cáncer.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>La vacunación contra el virus del papiloma humano ayuda a prevenir infecciones por tipos de VPH que pueden causar cáncer.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="mito" data-topic="anticoncepcion">
+<div class="myth-number">15</div>
+<div class="myth-question"><span class="myth-topic">Anticoncepción</span><h3>“La anticoncepción hormonal protege contra las infecciones de transmisión sexual.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>Las pastillas, implantes e inyecciones no protegen contra las ITS. El preservativo reduce el riesgo de muchas de ellas.</p></div></div></article>
+<article class="myth-card myth-quiz-card" data-answer="realidad" data-topic="cuerpo">
+<div class="myth-number">16</div>
+<div class="myth-question"><span class="myth-topic">Cuerpo y salud</span><h3>“Pedir orientación a personal de salud es válido aunque solo tengas dudas.”</h3>
+<div class="myth-choices"><button type="button" class="myth-choice" data-choice="mito"> <i class="bi bi-cloud"></i> Mito</button><button type="button" class="myth-choice" data-choice="realidad"><i class="bi bi-heart"></i> Realidad</button></div>
+<div class="myth-feedback" hidden aria-live="polite"><strong class="myth-result"></strong><p>No es necesario esperar a tener un problema. El personal de salud puede ofrecer información y orientación preventiva.</p></div></div></article>
+</div>
+<div class="myth-finish" id="mythFinish" hidden><span>♡</span><h2>¡Terminaste la actividad!</h2><p id="mythFinishText"></p><button type="button" class="btn-primary-custom" id="tryAgainMyths">Volver a intentarlo</button></div>
+
+</main>
+<footer class="site-footer"><div class="footer-brand"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><div><b>EduSex Villa Victoria</b><p>Información, cuidado y decisiones con confianza.</p></div></div><div class="footer-links"><a href="recursos.html">Recursos</a><a href="preguntas.html">Preguntas frecuentes</a><a href="accesibilidad.html">Accesibilidad</a></div><p class="footer-note">Contenido educativo. Si algo te preocupa, consulta a personal de salud.</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

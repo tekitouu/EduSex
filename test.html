@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>Test de conocimientos | EduSex Villa Victoria</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="back-page-button" href="inicio.html" onclick="if (history.length > 1) { event.preventDefault(); history.back(); }" aria-label="Regresar a la página anterior">← <span>Regresar</span></a>
+
+<header class="site-header">
+<div class="nav-shell">
+<a class="brand" href="inicio.html" aria-label="EduSex Villa Victoria, inicio"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><span><b>EduSex</b><small>VILLA VICTORIA</small></span></a>
+<button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav class="site-nav" id="siteNav"><a class="nav-link " href="inicio.html">Inicio</a>
+<a class="nav-link " href="aprende.html">Aprende</a>
+<a class="nav-link " href="mitos.html">Mitos y realidades</a>
+<a class="nav-link " href="ciclo.html">Herramientas</a>
+<a class="nav-link " href="centros.html">Centros de salud</a>
+<a class="nav-link " href="chatbot.html">Orientador virtual</a>
+<a class="nav-link" href="progreso.html">Mi progreso</a></nav>
+<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot">♡</span><span>Mi perfil</span></a></div>
+</div>
+</header>
+<main class="page-shell">
+
+<section class="page-hero tint-lilac"><div><p class="eyebrow">APRENDE JUGANDO</p><h1>¿Qué tanto sabes?</h1><p>Contesta estas preguntas de salud sexual y reproductiva. Cada respuesta te ayuda a aprender.</p></div><img src="https://thumbs.dreamstime.com/b/hombre-respondiendo-la-pregunta-del-test-online-en-pc-prueba-o-encuesta-l%C3%ADnea-aislado-con-l%C3%A1piz-preguntas-y-eligiendo-opci%C3%B3n-264882697.jpg" alt="Jóvenes estudiando"></section>
+<div class="quiz-layout"><section class="quiz-card"><div class="quiz-top"><span class="pill" id="quizTopic">Pregunta 1</span><span class="muted" id="quizProgress">1 de 5</span></div><div class="progress-track"><span id="quizProgressBar"></span></div><h2 id="quizQuestion"></h2><div id="quizOptions" class="quiz-options"></div><div id="quizFeedback" class="quiz-feedback" hidden></div><div class="quiz-actions"><button id="quizRestart" class="btn btn-outline">Reiniciar</button><button id="quizNext" class="btn btn-primary" disabled>Siguiente →</button></div></section><aside class="quiz-aside"><div class="feature-icon">✿</div><h3>Aprender, no juzgar</h3><p>Este test es una oportunidad para reconocer qué temas puedes repasar. No es una evaluación médica.</p><a href="aprende.html" class="text-link">Volver a los temas →</a></aside></div>
+
+</main>
+<footer class="site-footer"><div class="footer-brand"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><div><b>EduSex Villa Victoria</b><p>Información, cuidado y decisiones con confianza.</p></div></div><div class="footer-links"><a href="recursos.html">Recursos</a><a href="preguntas.html">Preguntas frecuentes</a><a href="accesibilidad.html">Accesibilidad</a></div><p class="footer-note">Contenido educativo. Si algo te preocupa, consulta a personal de salud.</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

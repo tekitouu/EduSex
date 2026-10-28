@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>Orientador virtual | EduSex Villa Victoria</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="back-page-button" href="inicio.html" onclick="if (history.length > 1) { event.preventDefault(); history.back(); }" aria-label="Regresar a la página anterior">← <span>Regresar</span></a>
+
+<header class="site-header">
+<div class="nav-shell">
+<a class="brand" href="inicio.html" aria-label="EduSex Villa Victoria, inicio"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><span><b>EduSex</b><small>VILLA VICTORIA</small></span></a>
+<button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav class="site-nav" id="siteNav"><a class="nav-link " href="inicio.html">Inicio</a>
+<a class="nav-link " href="aprende.html">Aprende</a>
+<a class="nav-link " href="mitos.html">Mitos y realidades</a>
+<a class="nav-link " href="ciclo.html">Herramientas</a>
+<a class="nav-link " href="centros.html">Centros de salud</a>
+<a class="nav-link active" href="chatbot.html">Orientador virtual</a>
+<a class="nav-link" href="progreso.html">Mi progreso</a></nav>
+<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot">♡</span><span>Mi perfil</span></a></div>
+</div>
+</header>
+<main class="page-shell">
+
+<section class="page-hero tint-lilac"><div><p class="eyebrow">ORIENTACIÓN Y APOYO</p><h1>Hablemos de tus dudas.</h1><p>Un espacio para preguntar sobre salud sexual y reproductiva, prevención, relaciones y redes de apoyo.</p></div><img src="https://i.pinimg.com/1200x/d5/90/64/d590647b3f4a27054ddd757ace1fb0ca.jpg" alt="Jóvenes en un ambiente de confianza"></section>
+<a class="quick-exit" href="https://www.google.com" title="Salir rápidamente">✕ Salida rápida</a><section class="chat-section">
+<div class="chat-config"><label for="apiKeyInput">✦ Gemini API Key</label><input id="apiKeyInput" type="password" class="form-control" placeholder="Pega tu API Key de Google AI Studio"><button id="saveApiKey" class="btn btn-outline">Aplicar clave</button><p class="api-feedback" role="status"></p></div>
+<div class="chat-card"><div class="chat-header"><div class="chat-avatar">✧</div><div><h2>Orientador Virtual EduSex</h2><p><span class="online-dot"></span> Disponible para orientarte</p></div><button id="clearChat" class="icon-button" title="Limpiar conversación">⌫</button></div>
+<div class="chat-suggestions"><span>Sugerencias:</span><button class="quick-topic" data-topic="métodos anticonceptivos eficaces">Métodos anticonceptivos</button><button class="quick-topic" data-topic="qué hacer en caso de sospecha de embarazo">Sospecha de embarazo</button><button class="quick-topic" data-topic="dónde buscar apoyo emocional confidencial">Apoyo emocional</button><button class="quick-topic" data-topic="mis derechos sexuales y reproductivos siendo joven">Mis derechos</button></div>
+<div class="chat-box" id="chatBox" aria-live="polite"><div class="message bot-message"><div class="message-content">Hola ♡ Soy el orientador virtual de EduSex. Puedes preguntarme sobre salud sexual, prevención, anticoncepción, consentimiento o redes de apoyo. ¿En qué puedo ayudarte?</div></div></div>
+<form id="chatForm" class="chat-input-row"><input type="text" id="userInput" class="form-control" placeholder="Escribe tu consulta aquí..." required autocomplete="off"><button id="sendBtn" class="btn btn-primary send-button" aria-label="Enviar mensaje">➤</button></form>
+</div><p class="chat-disclaimer">Para situaciones urgentes o preocupaciones de salud, acude a personal de salud o a un servicio de emergencia.</p>
+</section>
+<section class="section"><div class="section-heading"><div><p class="eyebrow">TAMBIÉN PUEDES EXPLORAR</p><h2>Temas relacionados</h2></div></div><div class="grid grid-3"><article class="mini-card"><h3>Mitos y realidades</h3><p>Información para distinguir mitos de hechos.</p><a href="mitos.html" class="text-link">Explorar →</a></article><article class="mini-card"><h3>Métodos anticonceptivos</h3><p>Opciones de prevención y cuidado.</p><a href="anticonceptivos.html" class="text-link">Conocer métodos →</a></article><article class="mini-card"><h3>Centros de salud</h3><p>Busca orientación presencial.</p><a href="centros.html" class="text-link">Encontrar centros →</a></article></div></section>
+
+</main>
+<footer class="site-footer"><div class="footer-brand"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><div><b>EduSex Villa Victoria</b><p>Información, cuidado y decisiones con confianza.</p></div></div><div class="footer-links"><a href="recursos.html">Recursos</a><a href="preguntas.html">Preguntas frecuentes</a><a href="accesibilidad.html">Accesibilidad</a></div><p class="footer-note">Contenido educativo. Si algo te preocupa, consulta a personal de salud.</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

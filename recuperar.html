@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>Recuperar acceso | EduSex Villa Victoria</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-body">
+<a class="back-page-button" href="inicio.html" onclick="if (history.length > 1) { event.preventDefault(); history.back(); }" aria-label="Regresar a la página anterior">← <span>Regresar</span></a>
+
+
+<main class="auth-layout">
+<section class="auth-visual"><img class="auth-photo" src="https://i.pinimg.com/736x/d2/58/0a/d2580a29bfbf43501e8fd97db25651a7.jpg" alt="Jóvenes en un ambiente de confianza"><div class="photo-overlay"></div><a class="brand brand-light" href="index.html"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><span><b>EduSex</b><small>VILLA VICTORIA</small></span></a><div class="visual-copy"><span class="eyebrow light">AQUÍ ESTAMOS</span><h1>Volver a empezar también está bien.</h1><p>Recupera el acceso a tu espacio.</p></div></section>
+<section class="auth-side"><div class="auth-card"><div class="auth-icon">✧</div><p class="eyebrow">RECUPERACIÓN DE ACCESO</p><h2>¿Olvidaste tu contraseña?</h2><p class="muted">Escribe el correo con el que te registraste.</p><form id="recoverForm" novalidate><div class="field"><label for="recoverEmail">Correo electrónico</label><input id="recoverEmail" class="form-control" type="email" required placeholder="tu@correo.com"><div class="invalid-feedback">Escribe un correo válido.</div></div><button class="btn btn-primary btn-wide">Continuar <span>→</span></button><div id="recoverFeedback" class="form-feedback" role="status"></div></form><p class="auth-switch"><a href="index.html">← Volver a iniciar sesión</a></p></div></section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

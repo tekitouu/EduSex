@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>Crear cuenta | EduSex Villa Victoria</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-body">
+<a class="back-page-button" href="inicio.html" onclick="if (history.length > 1) { event.preventDefault(); history.back(); }" aria-label="Regresar a la página anterior">← <span>Regresar</span></a>
+
+
+<main class="auth-layout">
+  <section class="auth-visual auth-visual-register">
+    <img class="auth-photo" src="https://i.pinimg.com/736x/49/0f/74/490f74fe935cc9c852ea00c0bf1d9dc4.jpg" alt="Amistades jóvenes compartiendo un momento">
+    <div class="photo-overlay"></div>
+    <a class="brand brand-light" href="index.html"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><span><b>EduSex</b><small>VILLA VICTORIA</small></span></a>
+    <div class="visual-copy"><span class="eyebrow light">EMPIEZA AQUÍ</span><h1>Un lugar para aprender sin miedo y sin juicios.</h1><p>Tu bienestar, tus preguntas y tus decisiones merecen un espacio seguro.</p><div class="visual-pills"><span>✿ Aprende</span><span>♡ Explora</span><span>✦ Decide</span></div></div>
+  </section>
+  <section class="auth-side"><div class="auth-card">
+    <div class="auth-icon">✿</div><p class="eyebrow">CREA TU ESPACIO</p><h2>Crear cuenta</h2><p class="muted">Completa tus datos para comenzar.</p>
+    <form id="registerForm" novalidate>
+      <div class="field"><label for="registerName">Nombre completo</label><input id="registerName" class="form-control" type="text" placeholder="¿Cómo te llamas?" minlength="3" required><div class="invalid-feedback">Escribe tu nombre completo.</div></div>
+      <div class="field"><label for="registerEmail">Correo electrónico</label><input id="registerEmail" class="form-control" type="email" placeholder="tu@correo.com" required><div class="invalid-feedback">Escribe un correo válido.</div></div>
+      <div class="field"><label for="registerAge">Edad</label><input id="registerAge" class="form-control" type="number" min="10" max="100" placeholder="Tu edad" required><div class="invalid-feedback">Ingresa una edad válida.</div></div>
+      <div class="field"><label for="registerPassword">Contraseña</label><div class="password-wrap"><input id="registerPassword" class="form-control" type="password" minlength="6" placeholder="Crea una contraseña" required><button type="button" class="password-toggle" data-toggle-password="registerPassword">◉</button></div><div class="invalid-feedback">Usa al menos 6 caracteres.</div></div>
+      <div class="field"><label for="registerConfirm">Confirmar contraseña</label><input id="registerConfirm" class="form-control" type="password" minlength="6" placeholder="Repite tu contraseña" required><div class="invalid-feedback">Las contraseñas deben coincidir.</div></div>
+      <fieldset class="avatar-picker"><legend>Elige tu avatar</legend><p class="muted">Escoge el símbolo que aparecerá en tu perfil.</p><div class="avatar-options">
+        <label class="avatar-option avatar-heart"><input type="radio" name="registerAvatar" value="heart" checked><span>♥</span><small>Corazón rosa</small></label>
+        <label class="avatar-option avatar-star"><input type="radio" name="registerAvatar" value="star"><span>★</span><small>Estrella azul</small></label>
+        <label class="avatar-option avatar-swirl"><input type="radio" name="registerAvatar" value="swirl"><span>꩜</span><small>Remolino morado</small></label>
+      </div></fieldset>
+      <label class="check-line consent-line"><input type="checkbox" id="registerTerms" required> Acepto los términos de uso y el aviso de privacidad.</label>
+      <button class="btn btn-primary btn-wide" type="submit">Crear mi cuenta <span>♡</span></button><div id="registerFeedback" class="form-feedback" role="status"></div>
+    </form>
+    <p class="auth-switch">¿Ya tienes cuenta? <a href="index.html">Inicia sesión</a></p>
+  </div></section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
