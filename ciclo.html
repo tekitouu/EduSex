@@ -23,25 +23,31 @@
 <a class="nav-link active" href="ciclo.html">Herramientas</a>
 <a class="nav-link " href="centros.html">Centros de salud</a>
 <a class="nav-link " href="chatbot.html">Orientador virtual</a>
+<a class="nav-link" href="comunidad.html">Comunidad</a>
 <a class="nav-link" href="progreso.html">Mi progreso</a></nav>
-<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot">♡</span><span>Mi perfil</span></a></div>
+<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot profile-nav-avatar" id="navProfileAvatar" aria-label="Foto de perfil">♡</span><span id="navProfileName">Mi perfil</span></a></div>
 </div>
 </header>
 <main class="page-shell">
 
 <section class="page-hero tint-pink"><div><p class="eyebrow">MI ESPACIO DE AUTOCUIDADO</p><h1>Mi ciclo menstrual</h1><p>Registra tus días, síntomas y emociones para reconocer tus propios patrones.</p></div><img src="https://i.pinimg.com/1200x/ec/de/37/ecde3773a543b00583436f5d4ca3ee5d.jpg" alt="Flores y cuaderno de autocuidado"></section>
 <section class="content-card cycle-calendar-card">
-<div class="section-heading compact"><div><p class="eyebrow">TU CALENDARIO</p><h2>Calendario menstrual</h2><p class="muted">Selecciona un día para registrarlo. Los días con registros tendrán una marca.</p></div><div class="calendar-controls"><button class="btn btn-outline" id="calendarPrev" type="button" aria-label="Mes anterior">‹</button><strong id="calendarMonthLabel"></strong><button class="btn btn-outline" id="calendarNext" type="button" aria-label="Mes siguiente">›</button></div></div>
-<div class="calendar-weekdays"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div><div id="cycleCalendar" class="cycle-calendar" aria-label="Calendario menstrual"></div><div class="calendar-legend"><span><i class="legend-dot period"></i> Menstruación</span><span><i class="legend-dot recorded"></i> Día registrado</span><span><i class="legend-dot today"></i> Hoy</span></div>
+  <div class="section-heading compact"><div><h2>Mi calendario menstrual</h2><p class="muted">Tus registros se reflejan aquí automáticamente.</p></div></div>
+  <div class="cycle-calendar-toolbar"><button type="button" id="cyclePrevMonth" aria-label="Mes anterior">‹</button><h3 id="cycleMonthLabel">Mes</h3><button type="button" id="cycleNextMonth" aria-label="Mes siguiente">›</button></div>
+  <div class="cycle-calendar-legend"><span><i class="legend-dot period"></i> Menstruación</span><span><i class="legend-dot spotting"></i> Manchado</span><span><i class="legend-dot today"></i> Hoy</span></div>
+  <div class="cycle-calendar-grid" id="cycleCalendar" aria-label="Calendario menstrual"></div>
+  <p class="cycle-selected-day" id="cycleSelectedDay">Selecciona un día para consultar su registro.</p>
 </section>
 <div class="grid grid-2 cycle-layout"><section class="content-card"><div class="section-heading compact"><div><h2>Registrar un nuevo día</h2><p class="muted">Completa los datos que quieras anotar.</p></div></div>
 <form id="cycleForm" novalidate><div class="field"><label for="cycleDate">Fecha</label><input id="cycleDate" class="form-control" type="date" required></div><div class="field"><label>¿Tuviste menstruación?</label><div class="radio-pills"><label><input type="radio" name="menstruation" value="Sí" required> Sí</label><label><input type="radio" name="menstruation" value="No"> No</label><label><input type="radio" name="menstruation" value="Manchado"> Solo manchado</label></div></div><div class="field"><label for="cycleMood">¿Cómo te sientes?</label><select id="cycleMood" class="form-control" required><option value="">Selecciona tu estado de ánimo</option><option>Feliz</option><option>Tranquila</option><option>Normal</option><option>Estresada</option><option>Ansiosa</option><option>Cansada</option><option>Triste</option><option>Irritable</option></select></div><div class="field"><label>Síntomas</label><div class="symptom-grid"><label class="symptom-pill"><input type="checkbox" name="cycleSymptoms" value="Cólicos"> Cólicos</label><label class="symptom-pill"><input type="checkbox" name="cycleSymptoms" value="Dolor de cabeza"> Dolor de cabeza</label><label class="symptom-pill"><input type="checkbox" name="cycleSymptoms" value="Hinchazón"> Hinchazón</label><label class="symptom-pill"><input type="checkbox" name="cycleSymptoms" value="Acné"> Acné</label><label class="symptom-pill"><input type="checkbox" name="cycleSymptoms" value="Náuseas"> Náuseas</label><label class="symptom-pill"><input type="checkbox" name="cycleSymptoms" value="Sensibilidad en senos"> Sensibilidad en senos</label><label class="symptom-pill"><input type="checkbox" name="cycleSymptoms" value="Cansancio"> Cansancio</label><label class="symptom-pill"><input type="checkbox" name="cycleSymptoms" value="Sin síntomas"> Sin síntomas</label></div></div><div class="field"><label for="cycleNotes">Notas opcionales</label><textarea id="cycleNotes" class="form-control" maxlength="200" placeholder="¿Cómo te sentiste hoy?"></textarea></div><button class="btn btn-primary btn-wide" type="submit">♡ Guardar registro</button><div id="cycleFeedback" class="form-feedback" role="status"></div></form></section>
-<section class="content-card"><div class="section-heading compact"><div><h2>Mis registros recientes</h2><p class="muted">Consulta o descarga tus registros.</p></div></div><div id="cycleRecords" class="cycle-records"></div><div class="export-actions"><button id="exportCyclePDF" class="btn btn-primary">Exportar en PDF</button><button id="exportCycleExcel" class="btn btn-mint">Exportar a Excel</button><button id="clearCycle" class="btn btn-outline">Borrar historial</button></div></section></div>
+<section class="content-card"><div class="section-heading compact"><div><h2>Mis registros recientes</h2><p class="muted">Consulta o descarga tus registros.</p></div></div><div id="cycleRecords" class="cycle-records"></div></section></div>
 <div class="notice notice-mint"><b>Recuerda:</b> el calendario es una herramienta de observación. No confirma la ovulación ni sustituye una consulta profesional.</div>
 
 </main>
 <footer class="site-footer"><div class="footer-brand"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><div><b>EduSex Villa Victoria</b><p>Información, cuidado y decisiones con confianza.</p></div></div><div class="footer-links"><a href="recursos.html">Recursos</a><a href="preguntas.html">Preguntas frecuentes</a><a href="accesibilidad.html">Accesibilidad</a></div><p class="footer-note">Contenido educativo. Si algo te preocupa, consulta a personal de salud.</p></footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

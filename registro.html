@@ -25,14 +25,9 @@
     <form id="registerForm" novalidate>
       <div class="field"><label for="registerName">Nombre completo</label><input id="registerName" class="form-control" type="text" placeholder="¿Cómo te llamas?" minlength="3" required><div class="invalid-feedback">Escribe tu nombre completo.</div></div>
       <div class="field"><label for="registerEmail">Correo electrónico</label><input id="registerEmail" class="form-control" type="email" placeholder="tu@correo.com" required><div class="invalid-feedback">Escribe un correo válido.</div></div>
-      <div class="field"><label for="registerAge">Edad</label><input id="registerAge" class="form-control" type="number" min="10" max="100" placeholder="Tu edad" required><div class="invalid-feedback">Ingresa una edad válida.</div></div>
       <div class="field"><label for="registerPassword">Contraseña</label><div class="password-wrap"><input id="registerPassword" class="form-control" type="password" minlength="6" placeholder="Crea una contraseña" required><button type="button" class="password-toggle" data-toggle-password="registerPassword">◉</button></div><div class="invalid-feedback">Usa al menos 6 caracteres.</div></div>
       <div class="field"><label for="registerConfirm">Confirmar contraseña</label><input id="registerConfirm" class="form-control" type="password" minlength="6" placeholder="Repite tu contraseña" required><div class="invalid-feedback">Las contraseñas deben coincidir.</div></div>
-      <fieldset class="avatar-picker"><legend>Elige tu avatar</legend><p class="muted">Escoge el símbolo que aparecerá en tu perfil.</p><div class="avatar-options">
-        <label class="avatar-option avatar-heart"><input type="radio" name="registerAvatar" value="heart" checked><span>♥</span><small>Corazón rosa</small></label>
-        <label class="avatar-option avatar-star"><input type="radio" name="registerAvatar" value="star"><span>★</span><small>Estrella azul</small></label>
-        <label class="avatar-option avatar-swirl"><input type="radio" name="registerAvatar" value="swirl"><span>꩜</span><small>Remolino morado</small></label>
-      </div></fieldset>
+      
       <label class="check-line consent-line"><input type="checkbox" id="registerTerms" required> Acepto los términos de uso y el aviso de privacidad.</label>
       <button class="btn btn-primary btn-wide" type="submit">Crear mi cuenta <span>♡</span></button><div id="registerFeedback" class="form-feedback" role="status"></div>
     </form>
@@ -40,6 +35,8 @@
   </div></section>
 </main>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

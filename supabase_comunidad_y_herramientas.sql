@@ -1,0 +1,3 @@
+-- ARCHIVO ANTIGUO RETIRADO. NO EJECUTAR.
+-- Ejecuta MIGRACION_COMPATIBILIDAD_SUPABASE.sql después de EduSex_Base_Datos_Supabase.sql.
+-- El SQL anterior definía columnas incompatibles con el esquema base de EduSex.

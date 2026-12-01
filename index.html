@@ -35,18 +35,18 @@
       <form id="loginForm" novalidate>
         <div class="field"><label for="loginEmail">Correo electrónico</label><input id="loginEmail" type="email" class="form-control" placeholder="tu@correo.com" required><div class="invalid-feedback">Escribe un correo electrónico válido.</div></div>
         <div class="field"><label for="loginPassword">Contraseña</label><div class="password-wrap"><input id="loginPassword" type="password" class="form-control" placeholder="Tu contraseña" minlength="6" required><button type="button" class="password-toggle" data-toggle-password="loginPassword" aria-label="Mostrar contraseña">◉</button></div><div class="invalid-feedback">Ingresa tu contraseña (mínimo 6 caracteres).</div></div>
-        <div class="form-row between"><label class="check-line"><input type="checkbox" id="rememberMe"> Recordarme</label><a href="recuperar.html">¿Olvidaste tu contraseña?</a></div>
+        <div class="form-row between"><label class="check-line" for="rememberAccount"><input id="rememberAccount" type="checkbox" checked disabled> Mantener mi sesión iniciada en este dispositivo</label><a href="recuperar.html">¿Olvidaste tu contraseña?</a></div>
         <button class="btn btn-primary btn-wide" type="submit">Iniciar sesión <span>→</span></button>
         <div id="loginFeedback" class="form-feedback" role="status"></div>
       </form>
       <p class="auth-switch">¿Aún no tienes cuenta? <a href="registro.html">Regístrate</a></p>
-      <div class="auth-divider"><span>también puedes explorar</span></div>
-      <a class="btn btn-soft btn-wide" href="inicio.html">Entrar a EduSex <span>✿</span></a>
     </div>
     <p class="auth-footer">Un espacio de información, respeto y decisiones conscientes.</p>
   </section>
 </main>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

@@ -23,19 +23,22 @@
 <a class="nav-link " href="ciclo.html">Herramientas</a>
 <a class="nav-link " href="centros.html">Centros de salud</a>
 <a class="nav-link " href="chatbot.html">Orientador virtual</a>
+<a class="nav-link" href="comunidad.html">Comunidad</a>
 <a class="nav-link" href="progreso.html">Mi progreso</a></nav>
-<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot">♡</span><span>Mi perfil</span></a></div>
+<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot profile-nav-avatar" id="navProfileAvatar" aria-label="Foto de perfil">♡</span><span id="navProfileName">Mi perfil</span></a></div>
 </div>
 </header>
 <main class="page-shell">
 
 <section class="page-hero tint-lilac"><div><p class="eyebrow">TU CAMINO DE APRENDIZAJE</p><h1>Mi progreso</h1><p>Consulta tus temas explorados y continúa aprendiendo a tu ritmo.</p></div><img src="https://i.pinimg.com/736x/f0/4f/b5/f04fb597df89fe3adf9257d4efe3aafd.jpg" alt="Aprendizaje en equipo"></section>
-<div class="grid grid-3"><article class="stat-card"><div class="feature-icon">♡</div><p class="muted">Temas explorados</p><h2 id="progressTopics">0</h2><span>Temas que puedes seguir revisando</span></article><article class="stat-card"><div class="feature-icon mint">☑</div><p class="muted">Test completados</p><h2 id="progressTests">0</h2><span>Tu aprendizaje sigue creciendo</span></article><article class="stat-card"><div class="feature-icon lilac">✦</div><p class="muted">Recursos guardados</p><h2 id="progressSaved">0</h2><span>Material para volver a consultar</span></article></div>
+<section class="content-card"><h2>Tu progreso</h2><div id="progressSummary" class="form-feedback" role="status" aria-live="polite">Consultando tu historial en Supabase…</div></section>
 <section class="section"><div class="section-heading"><div><h2>Continúa desde aquí</h2><p class="muted">Elige un tema para seguir explorando.</p></div></div><div class="grid grid-3"><article class="mini-card"><h3>Mitos y realidades</h3><p>Contrasta información sobre salud sexual.</p><a class="text-link" href="mitos.html">Repasar →</a></article><article class="mini-card"><h3>Test de conocimientos</h3><p>Practica con preguntas de opción múltiple.</p><a class="text-link" href="test.html">Continuar →</a></article><article class="mini-card"><h3>Orientador virtual</h3><p>Escribe una duda general.</p><a class="text-link" href="chatbot.html">Preguntar →</a></article></div></section>
 
 </main>
 <footer class="site-footer"><div class="footer-brand"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><div><b>EduSex Villa Victoria</b><p>Información, cuidado y decisiones con confianza.</p></div></div><div class="footer-links"><a href="recursos.html">Recursos</a><a href="preguntas.html">Preguntas frecuentes</a><a href="accesibilidad.html">Accesibilidad</a></div><p class="footer-note">Contenido educativo. Si algo te preocupa, consulta a personal de salud.</p></footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

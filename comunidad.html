@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fff0f5">
+<title>Comunidad | EduSex Villa Victoria</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="back-page-button" href="inicio.html" aria-label="Regresar">← <span>Regresar</span></a>
+<header class="site-header"><div class="nav-shell">
+<a class="brand" href="inicio.html"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex"><span><b>EduSex</b><small>VILLA VICTORIA</small></span></a>
+<button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav class="site-nav" id="siteNav"><a class="nav-link" href="inicio.html">Inicio</a><a class="nav-link" href="aprende.html">Aprende</a><a class="nav-link" href="mitos.html">Mitos y realidades</a><a class="nav-link" href="ciclo.html">Herramientas</a><a class="nav-link" href="centros.html">Centros de salud</a><a class="nav-link" href="chatbot.html">Orientador virtual</a><a class="nav-link active" href="comunidad.html">Comunidad</a><a class="nav-link" href="progreso.html">Mi progreso</a></nav>
+<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot profile-nav-avatar" id="navProfileAvatar" aria-label="Foto de perfil">♡</span><span id="navProfileName">Mi perfil</span></a></div>
+</div></header>
+<main class="page-shell">
+<section class="page-hero tint-lilac"><div><p class="eyebrow">APRENDEMOS EN COMUNIDAD</p><h1>Comunidad EduSex</h1><p>Comparte reflexiones, materiales educativos, dibujos e ideas relacionadas con la salud, el respeto y el bienestar.</p></div></section>
+<section class="community-layout">
+<aside class="content-card community-guidelines"><h2>Antes de publicar</h2><ul class="pretty-list"><li>Comparte únicamente contenido educativo y respetuoso.</li><li>No publiques datos personales, teléfonos, direcciones ni información de otras personas.</li><li>No subas imágenes íntimas, desnudos ni fotografías de terceros sin permiso.</li><li>Puedes reportar publicaciones que incumplan estas reglas.</li></ul><p class="muted small">Las publicaciones serán visibles para las cuentas autenticadas. El equipo administrador deberá revisar los reportes.</p></aside>
+<section class="community-main">
+<form id="communityPostForm" class="content-card community-compose">
+<h2>Crear publicación</h2><label class="visually-hidden" for="communityText">Escribe tu publicación</label><textarea id="communityText" class="form-control" maxlength="3000" rows="4" placeholder="Comparte algo que aprendiste o un mensaje educativo…"></textarea>
+<div class="community-compose-footer"><div><label for="communityImage" class="btn btn-outline"><i class="bi bi-image"></i> Añadir imagen</label><input id="communityImage" type="file" accept="image/png,image/jpeg,image/webp" hidden><small id="communityFileName" class="muted">PNG, JPG o WEBP · máximo 5 MB</small></div><button class="btn btn-primary" type="submit">Publicar</button></div>
+<p class="muted small">No compartas información médica identificable. Las imágenes se almacenarán en un espacio privado.</p>
+</form>
+<p id="communityStatus" class="form-feedback" role="status" aria-live="polite" data-supabase-required>Configura la conexión de Supabase para cargar y publicar contenido real.</p>
+<div id="communityFeed" class="community-feed" aria-live="polite"></div>
+</section></section>
+</main>
+<footer class="site-footer"><div class="footer-brand"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex"><div><b>EduSex Villa Victoria</b><p>Información, cuidado y decisiones con confianza.</p></div></div><div class="footer-links"><a href="recursos.html">Recursos</a><a href="preguntas.html">Preguntas frecuentes</a><a href="accesibilidad.html">Accesibilidad</a></div><p class="footer-note">Contenido educativo. Si algo te preocupa, consulta a personal de salud.</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="script.js"></script>
+</body></html>

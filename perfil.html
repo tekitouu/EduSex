@@ -23,22 +23,21 @@
 <a class="nav-link " href="ciclo.html">Herramientas</a>
 <a class="nav-link " href="centros.html">Centros de salud</a>
 <a class="nav-link " href="chatbot.html">Orientador virtual</a>
+<a class="nav-link" href="comunidad.html">Comunidad</a>
 <a class="nav-link" href="progreso.html">Mi progreso</a></nav>
-<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot">♡</span><span>Mi perfil</span></a></div>
+<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot profile-nav-avatar" id="navProfileAvatar" aria-label="Foto de perfil">♡</span><span id="navProfileName">Mi perfil</span></a></div>
 </div>
 </header>
 <main class="page-shell">
 
 <section class="page-hero tint-pink"><div><p class="eyebrow">MI ESPACIO</p><h1>Mi perfil</h1><p>Personaliza tus datos y tus preferencias de lectura.</p></div><img src="https://i.pinimg.com/1200x/3a/05/33/3a053381e0d3da5a4127d7d3cd10b235.jpg" alt="Jóvenes sonriendo"></section>
-<div class="profile-layout"><aside class="profile-card"><div class="profile-avatar" id="profileAvatar">♡</div><h2 id="profileDisplayName">Tu perfil</h2><p id="profileDisplayEmail" class="muted">Completa tus datos</p><span class="pill">Mi espacio EduSex</span></aside><section class="content-card"><h2>Editar información</h2><form id="profileForm"><div class="field"><label for="profileName">Nombre</label><input id="profileName" class="form-control" placeholder="Nombre para mostrar" required></div><div class="field"><label for="profileEmail">Correo electrónico</label><input id="profileEmail" class="form-control" type="email" placeholder="tu@correo.com" required></div><fieldset class="avatar-picker profile-avatar-picker"><legend>Mi avatar</legend><div class="avatar-options">
-<label class="avatar-option avatar-heart"><input type="radio" name="profileAvatarChoice" value="heart"><span>♥</span><small>Corazón rosa</small></label>
-<label class="avatar-option avatar-star"><input type="radio" name="profileAvatarChoice" value="star"><span>★</span><small>Estrella azul</small></label>
-<label class="avatar-option avatar-swirl"><input type="radio" name="profileAvatarChoice" value="swirl"><span>꩜</span><small>Remolino morado</small></label>
-</div></fieldset><div class="field"><label for="profilePronouns">¿Cómo prefieres que te llamemos?</label><select id="profilePronouns" class="form-control"><option>Por mi nombre</option><option>Ella</option><option>Él</option><option>Elle</option><option>Prefiero no decirlo</option></select></div><div class="field"><label for="profileInterests">Temas que te interesan</label><select id="profileInterests" class="form-control"><option>Salud sexual y reproductiva</option><option>Relaciones y consentimiento</option><option>Anticoncepción y prevención</option><option>Bienestar emocional</option></select></div><button class="btn btn-primary">Guardar cambios</button><div id="profileFeedback" class="form-feedback"></div></form></section></div>
+<div class="profile-layout"><aside class="profile-card"><div class="profile-avatar" id="profileAvatar">♡</div><label for="profileAvatarInput" class="btn btn-outline profile-avatar-button"><i class="bi bi-camera"></i> Cambiar foto</label><input id="profileAvatarInput" type="file" accept="image/png,image/jpeg,image/webp" hidden><h2 id="profileDisplayName">Tu perfil</h2><p id="profileDisplayEmail" class="muted">Completa tus datos</p><span class="pill">Mi espacio EduSex</span></aside><section class="content-card"><h2>Editar información</h2><form id="profileForm"><div class="field"><label for="profileName">Nombre</label><input id="profileName" class="form-control" placeholder="Nombre para mostrar" required></div><div class="field"><label for="profileEmail">Correo electrónico</label><input id="profileEmail" class="form-control" type="email" readonly aria-readonly="true"></div><button class="btn btn-primary">Guardar cambios</button><div id="profileFeedback" class="form-feedback"></div><button type="button" class="btn btn-outline" id="signOut">Cerrar sesión</button><div data-supabase-required class="form-feedback" role="status"></div></form></section></div>
 
 </main>
 <footer class="site-footer"><div class="footer-brand"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><div><b>EduSex Villa Victoria</b><p>Información, cuidado y decisiones con confianza.</p></div></div><div class="footer-links"><a href="recursos.html">Recursos</a><a href="preguntas.html">Preguntas frecuentes</a><a href="accesibilidad.html">Accesibilidad</a></div><p class="footer-note">Contenido educativo. Si algo te preocupa, consulta a personal de salud.</p></footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

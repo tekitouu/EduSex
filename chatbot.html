@@ -23,26 +23,33 @@
 <a class="nav-link " href="ciclo.html">Herramientas</a>
 <a class="nav-link " href="centros.html">Centros de salud</a>
 <a class="nav-link active" href="chatbot.html">Orientador virtual</a>
+<a class="nav-link" href="comunidad.html">Comunidad</a>
 <a class="nav-link" href="progreso.html">Mi progreso</a></nav>
-<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot">♡</span><span>Mi perfil</span></a></div>
+<div class="nav-account"><a href="perfil.html" class="profile-link"><span class="profile-dot profile-nav-avatar" id="navProfileAvatar" aria-label="Foto de perfil">♡</span><span id="navProfileName">Mi perfil</span></a></div>
 </div>
 </header>
 <main class="page-shell">
 
 <section class="page-hero tint-lilac"><div><p class="eyebrow">ORIENTACIÓN Y APOYO</p><h1>Hablemos de tus dudas.</h1><p>Un espacio para preguntar sobre salud sexual y reproductiva, prevención, relaciones y redes de apoyo.</p></div><img src="https://i.pinimg.com/1200x/d5/90/64/d590647b3f4a27054ddd757ace1fb0ca.jpg" alt="Jóvenes en un ambiente de confianza"></section>
-<a class="quick-exit" href="https://www.google.com" title="Salir rápidamente">✕ Salida rápida</a><section class="chat-section">
-<div class="chat-config"><label for="apiKeyInput">✦ Gemini API Key</label><input id="apiKeyInput" type="password" class="form-control" placeholder="Pega tu API Key de Google AI Studio"><button id="saveApiKey" class="btn btn-outline">Aplicar clave</button><p class="api-feedback" role="status"></p></div>
-<div class="chat-card"><div class="chat-header"><div class="chat-avatar">✧</div><div><h2>Orientador Virtual EduSex</h2><p><span class="online-dot"></span> Disponible para orientarte</p></div><button id="clearChat" class="icon-button" title="Limpiar conversación">⌫</button></div>
-<div class="chat-suggestions"><span>Sugerencias:</span><button class="quick-topic" data-topic="métodos anticonceptivos eficaces">Métodos anticonceptivos</button><button class="quick-topic" data-topic="qué hacer en caso de sospecha de embarazo">Sospecha de embarazo</button><button class="quick-topic" data-topic="dónde buscar apoyo emocional confidencial">Apoyo emocional</button><button class="quick-topic" data-topic="mis derechos sexuales y reproductivos siendo joven">Mis derechos</button></div>
-<div class="chat-box" id="chatBox" aria-live="polite"><div class="message bot-message"><div class="message-content">Hola ♡ Soy el orientador virtual de EduSex. Puedes preguntarme sobre salud sexual, prevención, anticoncepción, consentimiento o redes de apoyo. ¿En qué puedo ayudarte?</div></div></div>
-<form id="chatForm" class="chat-input-row"><input type="text" id="userInput" class="form-control" placeholder="Escribe tu consulta aquí..." required autocomplete="off"><button id="sendBtn" class="btn btn-primary send-button" aria-label="Enviar mensaje">➤</button></form>
-</div><p class="chat-disclaimer">Para situaciones urgentes o preocupaciones de salud, acude a personal de salud o a un servicio de emergencia.</p>
+<section class="content-card chat-section hikaru-shell">
+  <div class="hikaru-heading">
+    <img src="hikaru-avatar.webp" alt="Hikaru, orientador virtual" class="hikaru-avatar">
+    <div><p class="eyebrow">TU COMPAÑERO DE EDUSEX</p><h2>Hikaru</h2><p>Curioso, alegre y aquí para escucharte sin juzgarte.</p></div>
+    <span class="hikaru-online"><i></i> Orientación educativa</span>
+  </div>
+  <div class="hikaru-notice">Hikaru ofrece orientación educativa, no diagnósticos ni atención de emergencia. Evita compartir datos personales. Si necesitas atención médica, consulta un centro de salud.</div>
+  <div class="hikaru-messages" id="hikaruMessages" aria-live="polite"><div class="hikaru-message bot"><img src="hikaru-avatar.webp" alt=""><div><b>Hikaru</b><p>¡Hola! Soy Hikaru. ✨ Puedes preguntarme sobre consentimiento, anticonceptivos, ITS, menstruación o relaciones. ¿Qué te gustaría saber?</p></div></div></div>
+  <div class="hikaru-suggestions"><button type="button" data-hikaru-prompt="¿Qué significa consentimiento?">Consentimiento</button><button type="button" data-hikaru-prompt="¿Qué métodos anticonceptivos existen?">Anticonceptivos</button><button type="button" data-hikaru-prompt="¿Cómo puedo prevenir las ITS?">ITS</button><button type="button" data-hikaru-prompt="¿Cómo funciona el ciclo menstrual?">Ciclo menstrual</button></div>
+  <form id="hikaruForm" class="hikaru-composer"><label class="visually-hidden" for="hikaruInput">Escribe tu pregunta</label><input id="hikaruInput" maxlength="1000" placeholder="Escribe tu pregunta…" autocomplete="off" required><button type="submit" aria-label="Enviar mensaje">Enviar ↗</button></form>
+  <p id="hikaruFeedback" class="form-feedback" role="status"></p>
+  <p class="hikaru-footnote">Tus mensajes se guardan en tu cuenta de EduSex para que puedas consultar esta conversación después. No compartas información que te identifique.</p>
 </section>
-<section class="section"><div class="section-heading"><div><p class="eyebrow">TAMBIÉN PUEDES EXPLORAR</p><h2>Temas relacionados</h2></div></div><div class="grid grid-3"><article class="mini-card"><h3>Mitos y realidades</h3><p>Información para distinguir mitos de hechos.</p><a href="mitos.html" class="text-link">Explorar →</a></article><article class="mini-card"><h3>Métodos anticonceptivos</h3><p>Opciones de prevención y cuidado.</p><a href="anticonceptivos.html" class="text-link">Conocer métodos →</a></article><article class="mini-card"><h3>Centros de salud</h3><p>Busca orientación presencial.</p><a href="centros.html" class="text-link">Encontrar centros →</a></article></div></section>
 
 </main>
 <footer class="site-footer"><div class="footer-brand"><img class="brand-logo" src="logo-edusex-cecytem.png" alt="Logo EduSex Villa Victoria con la mascota CECyTEM"><div><b>EduSex Villa Victoria</b><p>Información, cuidado y decisiones con confianza.</p></div></div><div class="footer-links"><a href="recursos.html">Recursos</a><a href="preguntas.html">Preguntas frecuentes</a><a href="accesibilidad.html">Accesibilidad</a></div><p class="footer-note">Contenido educativo. Si algo te preocupa, consulta a personal de salud.</p></footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
