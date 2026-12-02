@@ -1,6 +1,4 @@
--- EduSex Villa Victoria: corrección del guardado del calendario menstrual
--- Ejecutar UNA SOLA VEZ en Supabase > SQL Editor.
--- No elimina registros existentes.
+
 
 begin;
 
