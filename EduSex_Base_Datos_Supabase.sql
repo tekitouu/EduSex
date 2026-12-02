@@ -1,7 +1,4 @@
--- ============================================================
--- EDUSEX VILLA VICTORIA | ESQUEMA INICIAL SUPABASE
--- Ejecutar UNA SOLA VEZ en el SQL Editor del proyecto EduSex.
--- ============================================================
+
 begin;
 
 -- 1. ROLES Y PERFILES
@@ -247,10 +244,39 @@ create policy comunidad_imagenes_delete_propias on storage.objects for delete to
 
 commit;
 
--- POSTERIOR A LA EJECUCIÓN:
--- Crear usuarios desde Authentication > Users o desde el formulario conectado.
--- Para asignar administrador, sustituye el UUID real de auth.users:
--- update public.perfiles set id_rol=(select id_rol from public.roles where nombre='administrador') where id='UUID-DE-LA-CUENTA';
--- Nunca expongas service_role/secret keys en HTML/JS.
--- El chatbot con IA requiere una Edge Function/backend seguro.
--- La puntuación de cuestionarios debe calcularse en backend si se requiere integridad.
+
+
+begin;
+
+alter table public.registros_ciclo
+  add column if not exists menstruacion text,
+  add column if not exists estado_animo text,
+  add column if not exists sintomas text[] not null default '{}',
+  add column if not exists notas text;
+
+alter table public.registros_ciclo enable row level security;
+
+drop policy if exists ciclo_select_propio on public.registros_ciclo;
+create policy ciclo_select_propio
+  on public.registros_ciclo for select to authenticated
+  using (usuario_id = (select auth.uid()));
+
+drop policy if exists ciclo_insert_propio on public.registros_ciclo;
+create policy ciclo_insert_propio
+  on public.registros_ciclo for insert to authenticated
+  with check (usuario_id = (select auth.uid()));
+
+drop policy if exists ciclo_update_propio on public.registros_ciclo;
+create policy ciclo_update_propio
+  on public.registros_ciclo for update to authenticated
+  using (usuario_id = (select auth.uid()))
+  with check (usuario_id = (select auth.uid()));
+
+drop policy if exists ciclo_delete_propio on public.registros_ciclo;
+create policy ciclo_delete_propio
+  on public.registros_ciclo for delete to authenticated
+  using (usuario_id = (select auth.uid()));
+
+commit;
+
+
